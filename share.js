@@ -2,6 +2,7 @@
   for (const bar of document.querySelectorAll('.share')) {
     const url = bar.dataset.url;
     const title = bar.dataset.title;
+    const status = bar.querySelector('.share-status');
     const native = bar.querySelector('.share-native');
     if (native && navigator.share) {
       native.hidden = false;
@@ -13,11 +14,11 @@
       copy.addEventListener('click', async () => {
         try {
           await navigator.clipboard.writeText(url);
-          copy.textContent = 'Copied';
+          status.textContent = 'Link copied';
         } catch {
-          copy.textContent = 'Copy failed';
+          status.textContent = 'Copy failed';
         }
-        setTimeout(() => { copy.textContent = 'Copy link'; }, 2000);
+        setTimeout(() => { status.textContent = ''; }, 2000);
       });
     }
   }
