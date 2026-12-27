@@ -38,116 +38,59 @@
   }
   </script>
 </head>
-<body>
-  <a class="skip" href="#main">Skip to content</a>
-  <header class="header">
-    <div class="wrap header-inner">
-      <a class="brand" href="./" aria-label="Meety Labs home">
-        <span class="brand-symbol" aria-hidden="true"><img class="light-art" src="assets/symbol-light.svg" alt="" width="44" height="44"><img class="dark-art" src="assets/symbol-dark.svg" alt="" width="44" height="44"></span>
-        <span>meety<span class="brand-labs">labs</span></span>
-      </a>
-      <nav class="navigation" aria-label="Main navigation">
-        <a href="#projects">Projects</a>
-        <a href="#ecosystem">How it works</a>
-        <a href="#get-started">Get started</a>
-        <a href="#community">Community</a>
-      </nav>
-      <div class="header-actions">
-        <button id="theme-toggle" class="theme-button" type="button" aria-label="Switch color theme" title="Switch color theme" hidden><span aria-hidden="true" class="theme-icon">◐</span></button>
-        <a class="header-github" href="https://github.com/meety-labs">GitHub <span aria-hidden="true">↗</span></a>
-      </div>
-    </div>
-  </header>
-  <main id="main">
-    <section class="hero wrap" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <p class="eyebrow"><span class="status-dot"></span> Open source. Self-hosted.</p>
-        <h1 id="hero-title">Connect on<br>your <span>terms.</span></h1>
-        <p class="hero-description">Video meetings, direct calls and messaging on infrastructure you control. An open communication ecosystem for people, teams and developers.</p>
-        <div class="actions">
-          <a class="button primary" href="#projects">Explore the projects <span aria-hidden="true">↓</span></a>
-          <a class="button secondary" href="https://github.com/meety-labs">View on GitHub <span aria-hidden="true">↗</span></a>
-        </div>
-        <p class="hero-note">MIT-licensed projects · Docker-ready servers · Open integration APIs</p>
-      </div>
-      <div class="hero-visual">
-        <div class="halo" aria-hidden="true"></div>
-        <figure class="meeting-window">
-          <div class="window-bar"><span class="window-dots" aria-hidden="true"><i></i><i></i><i></i></span><span>Meety · Video meeting</span><span></span></div>
-          <img src="assets/meeting.png" alt="Meety video meeting with two simulated participants and meeting controls" width="1280" height="800" fetchpriority="high">
-        </figure>
-        <figure class="phone-window">
-          <img src="assets/incoming.png" alt="Meety Nexus incoming video call on a mobile browser" width="780" height="1520">
-        </figure>
-      </div>
-    </section>
-    <div class="principles">
-      <div class="wrap principle-grid">
-        <div><div><strong>Run it yourself</strong><p>Deploy on your own infrastructure.</p></div></div>
-        <div><div><strong>Open by design</strong><p>MIT-licensed code and documented APIs.</p></div></div>
-        <div><div><strong>Keep it simple</strong><p>Browser-first communication, no unnecessary steps.</p></div></div>
-      </div>
-    </div>
-    <section class="section wrap" id="projects" aria-labelledby="projects-title">
-      <div class="section-heading">
-        <h2 id="projects-title">Meet the ecosystem.</h2>
-        <p>Start with link-based meetings. Add Nexus when you need ongoing communication with people and teams.</p>
-      </div>
-      <div class="product-grid">
-        <article class="product-card" id="meety">
-          <div class="product-image meety-image"><img src="assets/meeting.png" alt="Meety browser application in a video meeting" width="1280" height="800" loading="lazy"></div>
-          <div class="product-content">
-            <div class="product-top"><img class="product-logo light-art" src="assets/meety-light.svg" alt="Meety" width="460" height="145"><img class="product-logo dark-art" src="assets/meety-dark.svg" alt="Meety" width="460" height="145"><span class="product-type">Video meetings</span></div>
-            <h3>Meet, simply.</h3>
-            <p>Self-hosted video conferencing. Start a meeting, share a link and talk — no account, download or external media service needed for participants.</p>
-            <ul class="feature-list"><li>Voice, video and screen sharing over WebRTC</li><li>Instant and scheduled meetings, guest links</li><li>Self-hosted LiveKit media, no database required</li><li>Documented integration API for other apps</li></ul>
-            <div class="product-links"><a class="button primary" href="https://github.com/russlank/meety/blob/main/doc/deployment.md">Deploy Meety <span aria-hidden="true">↗</span></a><a class="text-link" href="https://github.com/meety-labs/meety">Source code ↗</a></div>
-            <div class="small-links"><a href="meety/">About Meety →</a><a href="https://github.com/russlank/meety/blob/main/doc/user-guide.md">User guide</a><a href="https://github.com/russlank/meety/releases/latest">Latest release</a><a href="https://hub.docker.com/r/russlank/meety">Docker Hub</a></div>
-          </div>
-        </article>
-        <article class="product-card" id="nexus">
-          <div class="product-image nexus-image"><img src="assets/nexus.png" alt="Meety Nexus contacts directory with audio call, video call and message actions" width="1350" height="960" loading="lazy"></div>
-          <div class="product-content">
-            <div class="product-top"><img class="product-logo nexus-logo light-art" src="assets/nexus-light.svg" alt="Meety Nexus" width="745" height="145"><img class="product-logo nexus-logo dark-art" src="assets/nexus-dark.svg" alt="Meety Nexus" width="745" height="145"><span class="product-type">Calls &amp; messaging</span></div>
-            <h3>Stay connected.</h3>
-            <p>Self-hosted team communication. Find people, call them directly, exchange messages and join group huddles. Nexus connects people; Meety powers their meetings.</p>
-            <ul class="feature-list"><li>Contacts, presence, direct calls and call history</li><li>Direct messages, groups, channels, threads and files</li><li>Multi-device ringing and optional Web Push</li><li>Huddles, guest links, admin tools and client APIs</li></ul>
-            <div class="product-links"><a class="button primary" href="https://github.com/russlank/meety-nexus/blob/main/doc/deployment.md">Deploy Nexus <span aria-hidden="true">↗</span></a><a class="text-link" href="https://github.com/meety-labs/meety-nexus">Source code ↗</a></div>
-            <div class="small-links"><a href="nexus/">About Nexus →</a><a href="https://github.com/russlank/meety-nexus/blob/main/doc/user-guide.md">User guide</a><a href="https://github.com/russlank/meety-nexus/releases/latest">Latest release</a><a href="https://hub.docker.com/r/russlank/meety-nexus">Docker Hub</a></div>
-          </div>
-        </article>
-      </div>
-      <div class="supporting-grid">
-        <article class="supporting-card" id="desktop"><img class="support-icon" src="assets/nexus-icon.svg" alt="" width="48" height="48"><div><h3>Meety Nexus Desktop</h3><p>Calls and messages in a window of their own, with system notifications and optional tray integration for Windows and Linux.</p><div class="small-links"><a href="https://github.com/russlank/meety-nexus-desktop/releases/latest">Download for desktop ↗</a><a href="https://github.com/meety-labs/meety-nexus-desktop">Source code ↗</a></div></div></article>
-        <article class="supporting-card"><div class="code-symbol" aria-hidden="true">&lt;/&gt;</div><div><h3>Meety Nexus UI</h3><p>Reusable React components, layouts and design tokens for building consistent, accessible Meety applications.</p><div class="small-links"><a href="https://github.com/meety-labs/meety-nexus-ui">Explore the UI library ↗</a></div></div></article>
-      </div>
-    </section>
-    <section class="ecosystem-band" id="ecosystem" aria-labelledby="ecosystem-title">
-      <div class="wrap ecosystem-grid">
-        <div><p class="eyebrow">Architecture</p><h2 id="ecosystem-title">Independent projects.<br>Stronger together.</h2><p>Meety can run on its own for simple meetings. Nexus adds identity, presence and ongoing communication, arranging calls that take place in Meety. Each project has its own documented APIs for integration.</p><a class="text-link" href="https://github.com/russlank/meety-nexus/blob/main/doc/architecture.md">Read the architecture ↗</a></div>
-        <div class="architecture" aria-label="Nexus connects users and coordinates calls. Meety handles the meetings using LiveKit.">
-          <div class="diagram-clients"><div>Web</div><div>Desktop</div><div>Mobile web</div></div>
-          <div class="diagram-line"><span>Calls &amp; messages</span></div>
-          <div class="diagram-node"><img src="assets/nexus-icon.svg" alt="" width="42" height="42"><div><strong>Meety Nexus</strong><small>Identity · presence · signalling · messaging</small></div></div>
-          <div class="diagram-line"><span>Meeting integration</span></div>
-          <div class="diagram-node"><img src="assets/meety-icon.svg" alt="" width="42" height="42"><div><strong>Meety + LiveKit</strong><small>Meetings · WebRTC audio and video</small></div></div>
-          <div class="diagram-boundary">Your infrastructure</div>
-        </div>
-      </div>
-    </section>
-    <section class="section wrap" id="get-started" aria-labelledby="start-title">
-      <div class="section-heading"><h2 id="start-title">Get started.</h2><p>Choose the communication experience you want to run. The documentation covers local testing, server deployment and Kubernetes examples.</p></div>
-      <div class="start-grid">
-        <article><h3>Host video meetings</h3><p>Run a standalone Meety stack with Docker Compose and LiveKit.</p><a class="text-link" href="https://github.com/russlank/meety/blob/main/doc/deployment.md">Meety deployment guide ↗</a></article>
-        <article><h3>Host your team's communication</h3><p>Deploy Nexus with PostgreSQL and Meety for calls, messages and huddles.</p><a class="text-link" href="https://github.com/russlank/meety-nexus/blob/main/doc/deployment.md">Nexus deployment guide ↗</a></article>
-        <article><h3>Build an integration</h3><p>Use documented APIs to bring meetings and calling into your own applications.</p><a class="text-link" href="https://github.com/russlank/meety/blob/main/doc/integration-api.md">Meety API ↗</a><a class="text-link" href="https://github.com/russlank/meety-nexus/blob/main/doc/client-api.md">Nexus client API ↗</a></article>
-      </div>
-      <p class="project-note">Meety and Nexus are developing open-source projects intended for small groups. Review the current release notes and operational requirements before deploying. Optional Nexus Web Push, email and Gravatar features can use external services; self-hosting does not imply end-to-end encryption.</p>
-    </section>
-    <section class="section community" id="community" aria-labelledby="community-title">
-      <div class="wrap community-inner"><div><h2 id="community-title">Help shape what comes next.</h2><p>Try the projects, share feedback, report issues or contribute code. If Meety Labs is useful to you, a star on GitHub helps other people discover it.</p><div class="actions"><a class="button primary" href="https://github.com/russlank/meety">Star Meety ↗</a><a class="button secondary" href="https://github.com/russlank/meety-nexus">Star Nexus ↗</a></div></div><div class="community-links"><a href="https://github.com/russlank/meety/discussions">Meety Discussions <span>↗</span></a><a href="https://github.com/russlank/meety-nexus/issues">Nexus issues and feedback <span>↗</span></a><a href="https://github.com/sponsors/russlank">Support development <span>↗</span></a></div></div>
-    </section>
-  </main>
-  <footer class="footer"><div class="wrap footer-inner"><a class="brand" href="./" aria-label="Meety Labs home"><span class="brand-symbol"><img class="light-art" src="assets/symbol-light.svg" alt="" width="36" height="36"><img class="dark-art" src="assets/symbol-dark.svg" alt="" width="36" height="36"></span><span>meety<span class="brand-labs">labs</span></span></a><span>Open source. On your terms.</span><div><a href="https://github.com/meety-labs">GitHub ↗</a><a href="https://github.com/meety-labs/meety-labs.github.io">Website source ↗</a></div></div></footer>
+<body class="home-page">
+<a class="skip" href="#main">Skip to content</a>
+<header class="header"><div class="wrap header-inner">
+<a class="brand" href="./" aria-label="Meety Labs home"><span class="brand-symbol"><img class="light-art" src="./assets/symbol-light.svg" alt="" width="44" height="44"><img class="dark-art" src="./assets/symbol-dark.svg" alt="" width="44" height="44"></span><span>meety<span class="brand-labs">labs</span></span></a>
+<nav class="navigation" aria-label="Main navigation"><a href="./meety/">Meety</a><a href="./nexus/">Nexus</a><a href="./#get-started">Get started</a><a href="./#community">Community</a></nav>
+<div class="header-actions"><button id="theme-toggle" class="theme-button" type="button" aria-label="Switch color theme" title="Switch color theme" hidden><span class="theme-icon" aria-hidden="true">◐</span></button><a class="header-github" href="https://github.com/meety-labs">GitHub <span aria-hidden="true">↗</span></a></div>
+</div></header>
+<main id="main">
+<section class="hero-shell wrap"><div class="hero">
+  <div class="hero-copy">
+    <p class="eyebrow"><span class="status-dot"></span> Open source · Self-hosted</p>
+    <h1>Connect on <span>your terms.</span></h1>
+    <p>Video meetings, direct calls and messaging on infrastructure you control. An open communication ecosystem for people, teams and developers.</p>
+    <div class="actions"><a class="button primary" href="#projects">Explore the projects <span aria-hidden="true">→</span></a><a class="button secondary" href="https://github.com/meety-labs">View on GitHub <span aria-hidden="true">↗</span></a></div>
+  </div>
+  <div class="hero-showcase">
+    <figure class="showcase-meety"><div class="showcase-label"><span class="showcase-dot"></span> Meety <span>Video meetings</span></div><img src="assets/meeting.png" alt="Meety video meeting with two simulated participants and meeting controls" width="1280" height="800" fetchpriority="high"></figure>
+    <figure class="showcase-nexus"><div class="showcase-label"><span class="showcase-dot"></span> Meety Nexus <span>Calls &amp; messaging</span></div><img src="assets/nexus.png" alt="Nexus contacts directory with audio call, video call and message actions" width="1350" height="960" fetchpriority="high"></figure>
+  </div>
+</div></section>
+<div class="wrap values"><div><strong>Run it yourself.</strong><p>Deploy on your own infrastructure.</p></div><div><strong>Open by design.</strong><p>MIT-licensed code and documented APIs.</p></div><div><strong>Keep it simple.</strong><p>Browser-first communication, no unnecessary steps.</p></div></div>
+<section class="wrap section" id="projects" aria-labelledby="projects-title">
+ <div class="section-intro"><h2 id="projects-title">Two projects.<br>One connected experience.</h2><p>Start with link-based meetings. Add Nexus when you need ongoing communication with people and teams.</p></div>
+ <div class="product-grid">
+ <article class="product-card meety-card" id="meety"><div class="product-content"><div class="product-top"><img class="product-logo light-art" src="assets/meety-light.svg" alt="Meety"><img class="product-logo dark-art" src="assets/meety-dark.svg" alt="Meety"><span>Video meetings</span></div><h3>Meet, simply.</h3><p>Self-hosted video conferencing. Start a meeting, share a link and talk — no account, download or external media service needed for participants.</p>
+ <ul class="feature-list"><li>Voice, video and screen sharing over WebRTC</li><li>Instant and scheduled meetings, guest links</li><li>Self-hosted LiveKit media, no database required</li><li>Documented integration API for other apps</li></ul>
+ <div class="actions"><a class="button primary" href="meety/">Discover Meety <span aria-hidden="true">→</span></a><a class="button secondary" href="https://github.com/russlank/meety/blob/main/doc/deployment.md">Deploy <span aria-hidden="true">↗</span></a></div>
+ <div class="small-links"><a href="https://github.com/meety-labs/meety">Source code <span aria-hidden="true">↗</span></a><a href="https://github.com/russlank/meety/releases/latest">Latest release <span aria-hidden="true">↗</span></a><a href="https://hub.docker.com/r/russlank/meety">Docker Hub <span aria-hidden="true">↗</span></a><a href="https://github.com/russlank/meety/blob/main/doc/user-guide.md">User guide <span aria-hidden="true">↗</span></a></div></div>
+ <div class="card-screen"><img src="assets/meety-join.png" alt="Meety pre-join screen with microphone and camera controls, invitation link and join button" width="1280" height="800" loading="lazy" decoding="async"></div></article>
+ <article class="product-card nexus-card" id="nexus"><div class="product-content"><div class="product-top"><img class="product-logo nexus-logo light-art" src="assets/nexus-light.svg" alt="Meety Nexus"><img class="product-logo nexus-logo dark-art" src="assets/nexus-dark.svg" alt="Meety Nexus"><span>Calls &amp; chat</span></div><h3>Stay connected.</h3><p>Self-hosted team communication. Find people, call them directly, exchange messages and join group huddles. Nexus connects people; Meety powers their meetings.</p>
+ <ul class="feature-list"><li>Contacts, presence, direct calls and call history</li><li>Messages, groups, channels, threads and files</li><li>Multi-device ringing and optional Web Push</li><li>Huddles, guest links, admin tools and client APIs</li></ul>
+ <div class="actions"><a class="button primary" href="nexus/">Discover Nexus <span aria-hidden="true">→</span></a><a class="button secondary" href="https://github.com/russlank/meety-nexus/blob/main/doc/deployment.md">Deploy <span aria-hidden="true">↗</span></a></div>
+ <div class="small-links"><a href="https://github.com/meety-labs/meety-nexus">Source code <span aria-hidden="true">↗</span></a><a href="https://github.com/russlank/meety-nexus/releases/latest">Latest release <span aria-hidden="true">↗</span></a><a href="https://hub.docker.com/r/russlank/meety-nexus">Docker Hub <span aria-hidden="true">↗</span></a><a href="https://github.com/russlank/meety-nexus/blob/main/doc/user-guide.md">User guide <span aria-hidden="true">↗</span></a></div></div>
+ <div class="card-screen"><img src="assets/nexus-channel.png" alt="Nexus releases channel with automated build updates and a team message" width="1350" height="960" loading="lazy" decoding="async"></div></article>
+ </div>
+ <div class="supporting-grid">
+  <article class="supporting-card" id="desktop"><img class="support-icon" src="assets/nexus-icon.svg" alt="" width="52" height="52"><div><h3>Meety Nexus Desktop</h3><p>Calls and messages in a window of their own, with system notifications and optional tray integration for Windows and Linux.</p><div class="small-links"><a href="https://github.com/russlank/meety-nexus-desktop/releases/latest">Download desktop <span aria-hidden="true">↗</span></a><a href="https://github.com/meety-labs/meety-nexus-desktop">Source code <span aria-hidden="true">↗</span></a></div></div></article>
+  <article class="supporting-card"><div class="code-symbol" aria-hidden="true">&lt;/&gt;</div><div><h3>Meety Nexus UI</h3><p>Reusable React components, layouts and design tokens for building consistent, accessible Meety applications.</p><div class="small-links"><a href="https://github.com/meety-labs/meety-nexus-ui">Explore UI library <span aria-hidden="true">↗</span></a></div></div></article>
+ </div>
+</section>
+<section class="wrap section ecosystem" id="ecosystem" aria-labelledby="ecosystem-title"><div class="ecosystem-panel"><div class="ecosystem-copy"><h2 id="ecosystem-title">Independent projects.<br><span>Stronger together.</span></h2><p>Meety can run on its own for simple meetings. Nexus adds identity, presence and ongoing communication, arranging calls that take place in Meety. Each project has its own documented APIs for integration.</p><a class="text-link" href="https://github.com/russlank/meety-nexus/blob/main/doc/architecture.md">Read the architecture <span aria-hidden="true">↗</span></a></div>
+<div class="architecture" aria-label="Nexus connects users and coordinates calls. Meety handles the meetings using LiveKit."><div class="diagram-clients"><div>Web</div><div>Desktop</div><div>Mobile web</div></div><div class="diagram-line"><span>Calls &amp; messages</span></div><div class="diagram-node"><img src="assets/nexus-icon.svg" alt="" width="44" height="44"><div><strong>Meety Nexus</strong><small>Identity · presence · signalling · messaging</small></div></div><div class="diagram-line"><span>Meeting integration</span></div><div class="diagram-node"><img src="assets/meety-icon.svg" alt="" width="44" height="44"><div><strong>Meety + LiveKit</strong><small>Meetings · WebRTC audio and video</small></div></div><div class="diagram-boundary">Your infrastructure</div></div></div></section>
+<section class="wrap section" id="get-started" aria-labelledby="start-title"><div class="section-intro"><h2 id="start-title">Run it your way.</h2><p>Choose the communication experience you want to run. The documentation covers local testing, server deployment and Kubernetes examples.</p></div><div class="start-grid">
+<article><h3>Host video meetings</h3><p>Run a standalone Meety stack with Docker Compose and LiveKit.</p><a class="text-link" href="https://github.com/russlank/meety/blob/main/doc/deployment.md">Meety deployment ↗</a></article>
+<article><h3>Connect your team</h3><p>Deploy Nexus with PostgreSQL and Meety for calls, messages and huddles.</p><a class="text-link" href="https://github.com/russlank/meety-nexus/blob/main/doc/deployment.md">Nexus deployment ↗</a></article>
+<article><h3>Build an integration</h3><p>Use documented APIs to bring meetings and calling into your own applications.</p><a class="text-link" href="https://github.com/russlank/meety/blob/main/doc/integration-api.md">Meety API ↗</a><a class="text-link" href="https://github.com/russlank/meety-nexus/blob/main/doc/client-api.md">Nexus client API ↗</a></article></div>
+<p class="project-note">Meety and Nexus are developing open-source projects intended for small groups. Review the current release notes and operational requirements before deploying. Optional Nexus Web Push, email and Gravatar features can use external services; self-hosting does not imply end-to-end encryption.</p></section>
+<section class="wrap section" id="community" aria-labelledby="community-title"><div class="community-panel"><div><h2 id="community-title">Help shape what comes next.</h2><p>Try the projects, share feedback or contribute code. A star on GitHub helps other people discover Meety Labs.</p><div class="actions"><a class="button primary" href="https://github.com/russlank/meety">Star Meety <span aria-hidden="true">↗</span></a><a class="button secondary" href="https://github.com/russlank/meety-nexus">Star Nexus <span aria-hidden="true">↗</span></a></div></div><div class="community-links"><a href="https://github.com/russlank/meety/discussions">Meety Discussions <span>↗</span></a><a href="https://github.com/russlank/meety-nexus/issues">Nexus issues and feedback <span>↗</span></a><a href="https://github.com/sponsors/russlank">Support development <span>↗</span></a></div></div></section>
+</main><footer class="footer"><div class="wrap footer-grid">
+<div class="footer-brand"><a class="brand" href="./" aria-label="Meety Labs home"><span class="brand-symbol"><img class="light-art" src="./assets/symbol-light.svg" alt="" width="40" height="40"><img class="dark-art" src="./assets/symbol-dark.svg" alt="" width="40" height="40"></span><span>meety<span class="brand-labs">labs</span></span></a><p>Open-source communication, on your terms.</p></div>
+<div><h3>Projects</h3><a href="./meety/">Meety</a><a href="./nexus/">Meety Nexus</a><a href="https://github.com/russlank/meety-nexus-desktop/releases/latest">Nexus Desktop ↗</a></div>
+<div><h3>Resources</h3><a href="./#get-started">Get started</a><a href="./#ecosystem">Architecture</a><a href="./#community">Community</a></div>
+<div><h3>Open source</h3><a href="https://github.com/meety-labs">GitHub ↗</a><a href="https://github.com/sponsors/russlank">Support development ↗</a><a href="https://github.com/meety-labs/meety-labs.github.io">Website source ↗</a></div>
+</div><div class="wrap footer-bottom"><span>Meety Labs</span><span>MIT-licensed projects · Built for self-hosting</span></div></footer>
 </body>
 </html>
